@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Crop Prediction Result</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #e8f5e9;
+            padding: 50px;
+        }
+
+        .box {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            max-width: 400px;
+            margin: auto;
+        }
+
+        h1 {
+            color: green;
+        }
+
+        .result {
+            font-size: 40px;
+            color: darkgreen;
+        }
+
+        a {
+            background: green;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h1>🌱 AI Crop Yield Prediction</h1>
+
+        <h2>Predicted Crop Yield</h2>
+
+        <div class="result">{{ prediction }}</div>
+
+        <br><br>
+
+        <a href="/">Go Back</a>
+    </div>
+
+</body>
+</html>

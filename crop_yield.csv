@@ -1,0 +1,17 @@
+
+Crop,Rainfall,Temperature,Area,Yield
+Rice,1200,28,2,8
+Rice,1000,30,3,10
+Rice,1500,27,2,9
+Wheat,500,25,2,5
+Wheat,600,22,3,8
+Wheat,450,24,2,4
+Maize,800,30,2,6
+Maize,900,28,3,9
+Maize,700,32,2,5
+Cotton,600,35,2,4
+Cotton,700,33,3,7
+Cotton,550,34,2,3
+Sugarcane,1400,30,2,15
+Sugarcane,1300,29,3,22
+Sugarcane,1500,31,2,17

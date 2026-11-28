@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Crop Yield Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1>🌱 AI Crop Yield Prediction</h1>
+    <h3>Predict Your Crop Production</h3>
+
+    <form action="/predict" method="POST">
+
+        <label>Crop Name:</label>
+        <input type="text" name="crop" required>
+
+        <br><br>
+
+        <label>Land Area (Acres):</label>
+        <input type="number" name="area" step="any" min="0.01" required>
+
+        <br><br>
+
+        <label>Rainfall (mm):</label>
+        <input type="number" name="rainfall" step="any" min="0" required>
+
+        <br><br>
+
+        <label>Temperature (°C):</label>
+        <input type="number" name="temperature" step="any" required>
+
+        <br><br>
+
+        <button type="submit">Predict Yield</button>
+
+    </form>
+
+</body>
+</html>
